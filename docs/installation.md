@@ -6,7 +6,7 @@ This guide explains the basic requirements and setup process for accessing TaskF
 ## System Requirements
 
 Users should have:
-- A modern web browse.
+- A modern and updated web browse.
 - A stable internet connection.
 - An active TaskFlow account.
 - A supported desktop or mobile device.
