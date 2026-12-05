@@ -15,4 +15,9 @@
 | In Progress | Ongoing |
 | Completed | Finished |
 
+## Task Organisation
+1. Set clear task titles and descriptions.
+2. Add realistic task deadlines.
+3. Add regular status updates.
+
 Users can edit or delete existing tasks.
